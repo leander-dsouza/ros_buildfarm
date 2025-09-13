@@ -3,7 +3,6 @@ name: ros_buildfarm-ci
 
 on:
   push:
-    branches: [master]
   pull_request:
 
 jobs:
